@@ -12,7 +12,7 @@ Agent skills for Claude and other AI agents. Unofficial, not affiliated with Ant
 
 | Skill | Zweck | Version |
 | --- | --- | --- |
-| [before-installs](before-installs/) | Prüft fremde Agent-Tools vor der Installation | 1.0.0 |
+| [before-installs](skills/before-installs/) | Prüft fremde Agent-Tools vor der Installation | 1.0.0 |
 
 ### before-installs
 
@@ -47,7 +47,7 @@ git clone https://github.com/DRMBY/agent-skills
 git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
 ```
 
-Danach den Ordner `before-installs` einbinden:
+Danach den Ordner `skills/before-installs` einbinden:
 
 - **Claude Code:** nach `~/.claude/skills/` kopieren
 - **Claude-App:** den Ordner als ZIP-Datei packen und in den Einstellungen unter Skills hochladen
@@ -84,7 +84,7 @@ MIT, siehe [LICENSE](LICENSE).
 
 | Skill | Purpose | Version |
 | --- | --- | --- |
-| [before-installs](before-installs/) | Vets third-party agent tools before installation | 1.0.0 |
+| [before-installs](skills/before-installs/) | Vets third-party agent tools before installation | 1.0.0 |
 
 ### before-installs
 
@@ -119,7 +119,7 @@ git clone https://github.com/DRMBY/agent-skills
 git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
 ```
 
-Then add the `before-installs` folder:
+Then add the `skills/before-installs` folder:
 
 - **Claude Code:** copy it to `~/.claude/skills/`
 - **Claude app:** compress the folder as a ZIP file and upload it in the settings under Skills
