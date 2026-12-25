@@ -44,7 +44,7 @@ Feste Version beziehen. Der Commit ist unveränderlich und entspricht before-ins
 
 ```bash
 git clone https://github.com/DRMBY/agent-skills
-git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
+git -C agent-skills checkout 3929f6e548825a76e5a55d40cd43bcdc7c2970eb
 ```
 
 Danach den Ordner `skills/before-installs` einbinden:
@@ -116,7 +116,7 @@ Get a pinned version. The commit is immutable and corresponds to before-installs
 
 ```bash
 git clone https://github.com/DRMBY/agent-skills
-git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
+git -C agent-skills checkout 3929f6e548825a76e5a55d40cd43bcdc7c2970eb
 ```
 
 Then add the `skills/before-installs` folder:
