@@ -40,10 +40,11 @@ Stand: erste Fassung, an Testbeispielen erprobt.
 
 Prüfe den Skill zuerst selbst. Er besteht aus drei Textdateien ohne mitgelieferte Skripte. Lies sie vollständig, gern nach seinem eigenen Ablauf.
 
-Feste Version beziehen:
+Feste Version beziehen. Der Commit ist unveränderlich und entspricht before-installs 1.0.0:
 
 ```bash
-git clone --depth 1 --branch before-installs-v1.0.0 https://github.com/DRMBY/agent-skills
+git clone https://github.com/DRMBY/agent-skills
+git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
 ```
 
 Danach den Ordner `before-installs` einbinden:
@@ -111,10 +112,11 @@ Status: first release, tested on sample cases.
 
 Review the skill yourself first. It consists of three text files with no bundled scripts. Read them in full, ideally by following the skill's own workflow.
 
-Get a pinned version:
+Get a pinned version. The commit is immutable and corresponds to before-installs 1.0.0:
 
 ```bash
-git clone --depth 1 --branch before-installs-v1.0.0 https://github.com/DRMBY/agent-skills
+git clone https://github.com/DRMBY/agent-skills
+git -C agent-skills checkout 25a4c2a4d2a97603c52b5a29971a0f243d0995cd
 ```
 
 Then add the `before-installs` folder:
